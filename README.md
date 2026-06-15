@@ -12,7 +12,7 @@ I work best at the intersection of business and technology: listening to busines
 - **Day job:** Sole architect & primary developer of [BOS](https://wojciechduda.pl) — an internal operations platform at [Bibby Financial Services Poland](https://www.bibbyfinancialservices.com/) supporting 500+ corporate factoring clients across 7+ departments. Modernized the original CodeIgniter 3 codebase with PSR standards, Symfony components, and Doctrine ORM.
 - **Recently shipped:** Export tool for **SWIFF** (Polish factoring industry information exchange) covering ~20,000 counterparties. AML integration with **GIIF** reporting.
 - **Pro bono:** Tech lead / DevOps / developer at [Fundacja na rzecz Pomocy Chorym na Białaczki](https://github.com/Fundacja-hematologiczna) (Foundation for People with Leukemia).
-- **Workflow:** Recent projects developed using **AI-assisted, spec-driven** approach (Claude Code, Codex).
+- **Workflow:** New projects built with an **AI-first, spec-driven** approach — intensive daily use of **Claude Code** and **Cursor**.
 - **Open to:** senior engineering / software architect roles in fintech, e-commerce, or SaaS — remote, hybrid, or Warsaw-based.
 
 ---
@@ -51,9 +51,10 @@ I work best at the intersection of business and technology: listening to busines
 ## 📦 Featured open source
 
 - **[civicrm-php](https://github.com/woduda/civicrm-php)** — _author_. PSR-18 compatible PHP client for CiviCRM REST APIv4.
+- **[civicrm-laravel](https://github.com/woduda/civicrm-laravel)** — _author_. Laravel service provider built on top of civicrm-php.
 - **[koolreport/core](https://github.com/koolreport/core)** — _contributor_. Open source PHP reporting framework I use in production at Bibby and contribute back to (177★).
 - **[cwsdigital/twill-metadata](https://github.com/cwsdigital/twill-metadata)** — _contributor_. SEO metadata package for Twill CMS (33★).
-- **[Fundacja-hematologiczna](https://github.com/Fundacja-hematologiczna)** — _volunteer engineering_. Long-term pro bono technical contributor; recently designed and built a Laravel REST API (OpenAPI/Swagger documented) for the Foundation's main website.
+- **[Fundacja-hematologiczna](https://github.com/Fundacja-hematologiczna)** — _volunteer engineering_. Long-term pro bono technical contributor; designed and built a Laravel REST API (OpenAPI/Swagger documented) for the Foundation's main website; deployed and integrated **CiviCRM** for the organization with a custom Laravel integration layer.
 
 🏔 **Arctic Code Vault Contributor** — code preserved in the GitHub Archive Program (2020).
 
@@ -65,6 +66,7 @@ I work best at the intersection of business and technology: listening to busines
 - **Pareto-driven.** 80% of impact from 20% of effort — while still caring about the details that matter for production reliability.
 - **Domain literacy first.** Factoring, e-invoicing, regulatory compliance (JPK, VAT White List, Split Payment, GIIF/AML) — I learn the business before I touch the architecture.
 - **Bridge between business and engineering.** I translate stakeholder requirements into systems, and engineering trade-offs back into business language.
+- **AI-first development.** New projects start from a spec, not a blank file — driven by **Claude Code** and **Cursor** throughout the entire development cycle.
 
 ---
 
